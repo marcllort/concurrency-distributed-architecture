@@ -1,7 +1,5 @@
-# Concurrency_DistributedArchitecture
+# Concurrency in sorting and search
 
-Theorical exercice. Explanations can be found on the PDF named Theory.pdf
+This exercise compares sequential algorithms with threaded implementations. It also examines how the direction of a search affects the number of elements visited.
 
-Comparison of how different algorithms can improve or worsen depending if used with Threads or not.
-
-Also investigated how some search methods can improve a lot just by changing the "direction" of the array.
+Read the [exercise brief](Exercici2.pdf) alongside the [implementations](src/). When comparing runs, keep the input size and ordering fixed. Measure thread startup separately and check that each version produces the same result before comparing elapsed times.
